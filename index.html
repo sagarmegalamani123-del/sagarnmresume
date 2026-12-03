@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">e
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sagar N M | Student & Web Developer</title>
+  <meta name="description" content="Portfolio of Your Name, student and web developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Social icons are defined once here and reused with <use href="#id"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+</svg>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <nav class="container nav-inner">
+    <a href="#home" class="logo">YN<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle dark/light mode">🌙</button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- ===== HOME / HERO ===== -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="hello">Hello, I'm</p>
+      <h1>SAGAR N MEGALAMANI</h1>
+      <h2 class="role">Student / Web Developer</h2>
+      <p class="lead">I'm a computer science student who builds clean, fast and useful websites. I enjoy turning ideas into real projects and I'm looking for internships where I can learn and contribute.</p>
+      <div class="btn-row">
+        <!-- "download" makes the browser save resume.pdf -->
+        <a href="resume.pdf" download="Your_Name_Resume.pdf" class="btn btn-primary" id="resumeBtn">Download Resume</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/sagarmegalamani123-del" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/sagar-megalamani-135247316/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#instagram"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="sag.jpeg" alt=" photo">
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="title reveal">About Me</h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>Hi! I'm a 3rd-year student who loves building things for the web. I started with simple HTML pages and now create full projects with databases, APIs and AI features.</p>
+        <p>I like clear code, tidy design and learning something new every week.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal"><h3>Education</h3><p>BE in Computer Science, Smt. Kamala & Sri Venkappa M. Agadi College of Engineering & Technology(2024 – 2028).</p></article>
+        <article class="card reveal"><h3>Career Goals</h3><p>To become a full-stack developer and build products that help people.</p></article>
+        <article class="card reveal"><h3>Interests</h3><p>Web development, AI tools, open source, problem solving and hackathons.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS (data-level = bar width, animated by script.js) ===== -->
+<section id="skills" class="section alt">
+  <div class="container">
+    <h2 class="title reveal">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill reveal"><div class="skill-top"><span>HTML</span><span>90%</span></div><div class="bar"><i data-level="90"></i></div></div>
+      <div class="skill reveal"><div class="skill-top"><span>CSS</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+      <div class="skill reveal"><div class="skill-top"><span>JavaScript</span><span>20%</span></div><div class="bar"><i data-level="20"></i></div></div>
+      <div class="skill reveal"><div class="skill-top"><span>Python</span><span>50%</span></div><div class="bar"><i data-level="50"></i></div></div>
+      <div class="skill reveal"><div class="skill-top"><span>Java</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+      <div class="skill reveal"><div class="skill-top"><span>C Programming</span><span>50%</span></div><div class="bar"><i data-level="50"></i></div></div>
+     
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION TIMELINE ===== -->
+<section id="education" class="section">
+  <div class="container">
+    <h2 class="title reveal">Education</h2>
+    <div class="timeline">
+      <article class="t-item reveal"><span class="year">2024 – 2028</span><h3>BE in Computer Science</h3><p class="muted">Smt. Kamala & Sri Venkappa M. Agadi College of Engineering & Technology · Belagavi University</p><p>CGPA: 8.9/10.  Coursework: Data Structures, DBMS, Operating Systems, Web Technologies.</p></article>
+      <article class="t-item reveal"><span class="year">2022 – 2024</span><h3>Class 12 (Science)</h3><p class="muted">MRM pu College · State Board</p><p>Scored 90%. Subjects: Physics, Chemistry, Maths, Biology.</p></article>
+      <article class="t-item reveal"><span class="year">2022</span><h3>Class 10</h3><p class="muted">Morarji Desai Residental School Yalavatti · State Board</p><p>Scored 96%. School topper in Mathematics.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+
+
+<!-- ===== CERTIFICATIONS & ACHIEVEMENTS ===== -->
+<section id="certifications" class="section">
+  <div class="container">
+    <h2 class="title reveal">Certifications &amp; Achievements</h2>
+    <div class="cards cert-grid">
+      <article class="card reveal"><h3>🎓 Completion of Java Training</h3><p class="muted">Edupyramid · 2025</p></article>
+      <article class="card reveal"><h3>🐍 Python for Everybody</h3><p class="muted">Coursera · 2024</p></article>
+      <article class="card reveal"><h3>🏆 Hackathon Participent</h3><p class="muted">College Tech Fest · 2026</p></article>
+      <article class="card reveal"><h3>🛠 Html &amp; Css Learned</h3><p class="muted">Youtube class · 2026</p></article>
+      <article class="card reveal"><h3>🤖 Mini Project  Workshop</h3><p class="muted">College Fest· 2026</p></article>
+      <article class="card reveal"><h3>🎤 Technical Paper Presentation</h3><p class="muted">Inter-College Event · 2025</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section alt">
+  <div class="container">
+    <h2 class="title reveal">Contact Me</h2>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p>Have a project, internship or question? Send me a message.</p>
+        <ul class="info">
+          <li><strong>Email</strong><a href="mailto:sagarmegalamani123@gmail.com">sagarmegalamani123@gmail.com</a></li>
+          <li><strong>Phone</strong><a href="tel:+91 7019960284">+91 7019960284</a></li>
+          <li><strong>Location</strong><span>Haveri, Karnataka, India</span></li>
+          <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/sagar-megalamani-135247316/" target="_blank" rel="noopener">linkedin.com/in/sagar-megalamani-135247316/</a></li>
+          <li><strong>GitHub</strong><a href="https://github.com/sagar-megalamani" target="_blank" rel="noopener">github.com/sagar-megalamani</a></li>
+        </ul>
+      </div>
+      <!-- novalidate: JavaScript does the validation (see script.js) -->
+      <form id="contactForm" class="form reveal" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" type="text" autocomplete="name"><small class="error"></small></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><small class="error"></small></div>
+        <div class="field"><label for="subject">Subject</label><input id="subject" type="text"><small class="error"></small></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" rows="5"></textarea><small class="error"></small></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container foot-inner">
+    <p>© <span id="year">2026</span> Sagar Megalamani. All rights reserved.</p>
+    <div class="socials">
+      <a href="https://github.com/sagar-megalamani" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+      <a href="https://www.linkedin.com/in/sagar-megalamani-135247316/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+      <a href="" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#instagram"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
