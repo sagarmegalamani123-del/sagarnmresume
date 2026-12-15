@@ -12,7 +12,7 @@
 }
 [data-theme="light"] {
   --bg: #ffffff; --bg-alt: #ffffff; --card: #35006f;
-  --text: #0a0a0a; --muted: #000000; --line: #ece1eb; --accent: #f000d8;
+  --text: #f4f4f4; --muted: #000000; --line: #ece1eb; --accent: #f000d8;
 }
 
 /* ===== 2. BASE ===== */
